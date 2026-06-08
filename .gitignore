@@ -1,0 +1,15 @@
+# Archivos de compilación de Java (Donde se generan los .class)
+out/
+target/
+*.class
+
+# Configuraciones locales del IDE que no queremos compartir
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/dictionaries
+.idea/shelf/
+
+# Archivos de registro y del sistema
+*.log
+.DS_Store
+Thumbs.db
